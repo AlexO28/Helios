@@ -1,0 +1,418 @@
+
+R version 3.1.2 (2014-10-31) -- "Pumpkin Helmet"
+Copyright (C) 2014 The R Foundation for Statistical Computing
+Platform: i386-w64-mingw32/i386 (32-bit)
+
+R -- это свободное ПО, и оно поставляется безо всяких гарантий.
+Вы вольны распространять его при соблюдении некоторых условий.
+Введите 'license()' для получения более подробной информации.
+
+R -- это проект, в котором сотрудничает множество разработчиков.
+Введите 'contributors()' для получения дополнительной информации и
+'citation()' для ознакомления с правилами упоминания R и его пакетов
+в публикациях.
+
+Введите 'demo()' для запуска демонстрационных программ, 'help()' -- для
+получения справки, 'help.start()' -- для доступа к справке через браузер.
+Введите 'q()', чтобы выйти из R.
+
+> library(shiny)
+Предупреждение
+пакет 'shiny' был собран под R версии 3.1.3 
+> runApp("C:\\Helios2", launch.browser=TRUE)
+
+Listening on http://127.0.0.1:7134
+Предупреждение в checkEncoding(file) :
+  You should not include the Byte Order Mark (BOM) in C:\Helios2/ui.R. Please re-save it in UTF-8 without BOM. See http://shiny.rstudio.com/articles/unicode.html for more info.
+Предупреждение в checkEncoding(file) :
+  You should not include the Byte Order Mark (BOM) in C:\Helios2/server.R. Please re-save it in UTF-8 without BOM. See http://shiny.rstudio.com/articles/unicode.html for more info.
+Предупреждение: package 'data.table' was built under R version 3.1.3
+Предупреждение: package 'fasttime' was built under R version 3.1.3
+Предупреждение: package 'openxlsx' was built under R version 3.1.3
+Предупреждение: package 'zoo' was built under R version 3.1.3
+
+Attaching package: 'zoo'
+
+The following objects are masked from 'package:base':
+
+    as.Date, as.Date.numeric
+
+Предупреждение: package 'TTR' was built under R version 3.1.3
+Предупреждение: package 'RODBC' was built under R version 3.1.3
+Предупреждение в Sys.setlocale(, "ru_RU") :
+  ОС сообщает, что запрос установки локали в "ru_RU" не может быть выполнен
+Предупреждение: package 'boot' was built under R version 3.1.3
+[1] "USD000UTSTOM@CETS"
+[1] "SIM6@FORTS"
+[1] "NA"
+                  Time                    Security   Price Volume Direction
+1: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6975    123       Buy
+2: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.7000     27       Buy
+3: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.7000      5       Buy
+4: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6250    200       Buy
+5: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6000     27      Sell
+6: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6000      5      Sell
+[1] "U"
+      time                       
+ Min.   :2016-06-09 10:15:00.00  
+ 1st Qu.:2016-06-09 13:25:30.00  
+ Median :2016-06-09 16:55:00.00  
+ Mean   :2016-06-09 16:58:18.17  
+ 3rd Qu.:2016-06-09 20:29:30.00  
+ Max.   :2016-06-09 23:40:00.00  
+                  Time                  Security Price Volume Direction
+1: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63711      3      Sell
+2: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63711      5      Sell
+3: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63710      6      Sell
+4: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63710     10      Sell
+5: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63707     50      Sell
+6: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63707      8      Sell
+[1] "S"
+      time                       
+ Min.   :2016-06-09 10:15:00.00  
+ 1st Qu.:2016-06-09 13:25:30.00  
+ Median :2016-06-09 16:55:00.00  
+ Mean   :2016-06-09 16:58:18.17  
+ 3rd Qu.:2016-06-09 20:29:30.00  
+ Max.   :2016-06-09 23:40:00.00  
+[1] "USD000UTSTOM@CETS!: 2016_06_04 not found"
+[1] "USD000UTSTOM@CETS!: 2016_06_05 not found"
+[1] "USD000UTSTOM@CETS!: 2016_06_09 not found"
+[1] "mask chosen"
+[1] "bid"
+[1] "ask"
+[1] "SIM6@FORTS!: 2016_06_04 not found"
+[1] "SIM6@FORTS!: 2016_06_05 not found"
+[1] "SIM6@FORTS!: 2016_06_09 not found"
+[1] "mask chosen"
+[1] "bid"
+[1] "ask"
+[1] 2
+[1] 1 2
+[1] 2 6
+Предупреждение в `[.data.table`(tab, , `:=`(stavkabid, (si.bid * num1 - dol.bid *  :
+  Invalid .internal.selfref detected and fixed by taking a (shallow) copy of the data.table so that := can add this new column by reference. At an earlier point, this data.table has been copied by R (or been created manually using structure() or similar). Avoid key<-, names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. Also, in R<=v3.0.2, list(DT1,DT2) copied the entire DT1 and DT2 (R's list() used to copy named objects); please upgrade to R>v3.0.2 if that is biting. If this message doesn't help, please report to datatable-help so the root cause can be fixed.
+[1] "select [Date], [Time], [SecurityCode], Price, Volume, Side from dbo.DBQuikTrades (nolock) where (Portfolio = 'MB0177810692'  or Portfolio = 'R0L0LL5') \n           and (convert(Date, [Date], 103) >= '2016-05-30') and  (convert(Date, [Date], 103) <= '2016-06-09')"
+[1] "select [Date], [Time], [SecurityCode], Price, Volume, Side from dbo.DBQuikTrades114 (nolock) where (Portfolio = 'MB0177810692'  or Portfolio = 'R0L0LL5') \n           and (convert(Date, [Date], 103) >= '2016-05-30') and  (convert(Date, [Date], 103) <= '2016-06-09')"
+              usd.Time      usd.Security usd.Volume usd.Price usd.Direction
+1: 2016-06-09 15:27:16 USD000UTSTOM@CETS         10   64.2250           Buy
+2: 2016-06-09 16:14:13 USD000UTSTOM@CETS         25   64.2775           Buy
+3: 2016-06-09 16:49:08 USD000UTSTOM@CETS         25   64.2250           Buy
+4: 2016-06-09 17:39:02 USD000UTSTOM@CETS         25   64.4100           Buy
+5: 2016-06-09 17:50:35 USD000UTSTOM@CETS         25   64.2000           Buy
+6: 2016-06-09 18:09:16 USD000UTSTOM@CETS        -25   64.0075          Sell
+     usd.Date usd.hedgeid usd.hedgeidmin             si.Time si.Security
+1: 2016-06-09         194            194 2016-06-09 15:27:16  SIM6@FORTS
+2: 2016-06-09         197            195 2016-06-09 16:14:31  SIM6@FORTS
+3: 2016-06-09         222            210 2016-06-09 16:49:08  SIM6@FORTS
+4: 2016-06-09         232            232 2016-06-09 17:39:06  SIM6@FORTS
+5: 2016-06-09         234            233 2016-06-09 17:50:56  SIM6@FORTS
+6: 2016-06-09         244            235 2016-06-09 18:09:16  SIM6@FORTS
+   si.Volume si.Price si.Direction    si.Date si.id  diff stavka deltatime
+1:       -10   64.345         Sell 2016-06-09    56 120.0 0.1200         0
+2:        -7   64.397         Sell 2016-06-09    57 119.5 0.1195        18
+3:        -1   64.345         Sell 2016-06-09    60 120.0 0.1200         0
+4:       -25   64.534         Sell 2016-06-09    62 124.0 0.1240         4
+5:       -12   64.314         Sell 2016-06-09    63 114.0 0.1140        21
+6:         9   64.110          Buy 2016-06-09    64 102.5 0.1025         0
+                  Time  dol.bid  dol.ask   dol.date dol.close   si.bid   si.ask
+1: 2016-06-09 19:16:00 64.14250 64.14000 2016-06-09  64.14125 64258.64 64258.10
+2: 2016-06-09 19:17:00 64.18000 64.17980 2016-06-09  64.17990 64290.62 64288.52
+3: 2016-06-09 19:21:00 64.17050 64.16995 2016-06-09  64.17023 64292.78 64290.80
+4: 2016-06-09 19:22:00 64.17000 64.17250 2016-06-09  64.17125 64278.56 64281.94
+5: 2016-06-09 19:23:00 64.16045 64.14705 2016-06-09  64.15375 64270.34 64270.04
+6: 2016-06-09 19:24:00 64.13710 64.14180 2016-06-09  64.13945 64245.02 64252.00
+      si.date si.close stavkabid stavkaask   stavka       Date daysdiff diffs
+1: 2016-06-09 64258.37   0.11614   0.11810 0.117120 2016-06-09        7     7
+2: 2016-06-09 64289.57   0.11062   0.10872 0.109670 2016-06-09        7     7
+3: 2016-06-09 64291.79   0.12228   0.12085 0.121565 2016-06-09        7     7
+4: 2016-06-09 64280.25   0.10856   0.10944 0.109000 2016-06-09        7     7
+5: 2016-06-09 64270.19   0.10989   0.12299 0.116440 2016-06-09        7     7
+6: 2016-06-09 64248.51   0.10792   0.11020 0.109060 2016-06-09        7     7
+   newdiffs  avstavka1    avstavka2 stavkaexp spreadplusunreal
+1:        6 0.01952000 0.0003043283 0.1138224        0.1375724
+2:        6 0.01827833 0.0002847984 0.1138009        0.1375509
+3:        6 0.02026083 0.0003157357 0.1138412        0.1375912
+4:        6 0.01816667 0.0002830967 0.1138160        0.1375660
+5:        6 0.01940667 0.0003025025 0.1138297        0.1375797
+6:        6 0.01817667 0.0002833929 0.1138049        0.1375549
+   spreadminusunreal   id
+1:        0.09007243 5981
+2:        0.09005086 5982
+3:        0.09009119 5983
+4:        0.09006604 5984
+5:        0.09007967 5985
+6:        0.09005490 5986
+              usd.Time      usd.Security usd.Volume usd.Price usd.Direction
+1: 2016-06-09 15:27:16 USD000UTSTOM@CETS         10   64.2250           Buy
+2: 2016-06-09 16:14:13 USD000UTSTOM@CETS         25   64.2775           Buy
+3: 2016-06-09 16:49:08 USD000UTSTOM@CETS         25   64.2250           Buy
+4: 2016-06-09 17:39:02 USD000UTSTOM@CETS         25   64.4100           Buy
+5: 2016-06-09 17:50:35 USD000UTSTOM@CETS         25   64.2000           Buy
+6: 2016-06-09 18:09:16 USD000UTSTOM@CETS        -25   64.0075          Sell
+     usd.Date usd.hedgeid usd.hedgeidmin             si.Time si.Security
+1: 2016-06-09         194            194 2016-06-09 15:27:16  SIM6@FORTS
+2: 2016-06-09         197            195 2016-06-09 16:14:31  SIM6@FORTS
+3: 2016-06-09         222            210 2016-06-09 16:49:08  SIM6@FORTS
+4: 2016-06-09         232            232 2016-06-09 17:39:06  SIM6@FORTS
+5: 2016-06-09         234            233 2016-06-09 17:50:56  SIM6@FORTS
+6: 2016-06-09         244            235 2016-06-09 18:09:16  SIM6@FORTS
+   si.Volume si.Price si.Direction    si.Date si.id  diff stavka deltatime
+1:       -10   64.345         Sell 2016-06-09    56 120.0 0.1200         0
+2:        -7   64.397         Sell 2016-06-09    57 119.5 0.1195        18
+3:        -1   64.345         Sell 2016-06-09    60 120.0 0.1200         0
+4:       -25   64.534         Sell 2016-06-09    62 124.0 0.1240         4
+5:       -12   64.314         Sell 2016-06-09    63 114.0 0.1140        21
+6:         9   64.110          Buy 2016-06-09    64 102.5 0.1025         0
+                  Time
+1: 2016-06-09 15:27:00
+2: 2016-06-09 16:14:00
+3: 2016-06-09 16:49:00
+4: 2016-06-09 17:39:00
+5: 2016-06-09 17:51:00
+6: 2016-06-09 18:09:00
+              usd.Time      usd.Security usd.Volume usd.Price usd.Direction
+1: 2016-06-09 15:27:16 USD000UTSTOM@CETS         10   64.2250           Buy
+2: 2016-06-09 16:14:13 USD000UTSTOM@CETS         25   64.2775           Buy
+3: 2016-06-09 16:49:08 USD000UTSTOM@CETS         25   64.2250           Buy
+4: 2016-06-09 17:39:02 USD000UTSTOM@CETS         25   64.4100           Buy
+5: 2016-06-09 17:50:35 USD000UTSTOM@CETS         25   64.2000           Buy
+6: 2016-06-09 18:09:16 USD000UTSTOM@CETS        -25   64.0075          Sell
+     usd.Date usd.hedgeid usd.hedgeidmin             si.Time si.Security
+1: 2016-06-09         194            194 2016-06-09 15:27:16  SIM6@FORTS
+2: 2016-06-09         197            195 2016-06-09 16:14:31  SIM6@FORTS
+3: 2016-06-09         222            210 2016-06-09 16:49:08  SIM6@FORTS
+4: 2016-06-09         232            232 2016-06-09 17:39:06  SIM6@FORTS
+5: 2016-06-09         234            233 2016-06-09 17:50:56  SIM6@FORTS
+6: 2016-06-09         244            235 2016-06-09 18:09:16  SIM6@FORTS
+   si.Volume si.Price si.Direction    si.Date si.id  diff stavka deltatime
+1:       -10   64.345         Sell 2016-06-09    56 120.0 0.1200         0
+2:        -7   64.397         Sell 2016-06-09    57 119.5 0.1195        18
+3:        -1   64.345         Sell 2016-06-09    60 120.0 0.1200         0
+4:       -25   64.534         Sell 2016-06-09    62 124.0 0.1240         4
+5:       -12   64.314         Sell 2016-06-09    63 114.0 0.1140        21
+6:         9   64.110          Buy 2016-06-09    64 102.5 0.1025         0
+                  Time dol.bid dol.ask   dol.date dol.close   si.bid   si.ask
+1: 2016-06-09 15:27:00 64.2750 64.2805 2016-06-09  64.27775 64388.46 64390.08
+2: 2016-06-09 16:14:00 64.3600 64.3550 2016-06-09  64.35750 64476.40 64480.94
+3: 2016-06-09 16:49:00 64.2811 64.2275 2016-06-09  64.25430 64404.78 64394.92
+4: 2016-06-09 17:39:00 64.4160 64.4225 2016-06-09  64.41925 64538.56 64537.50
+5: 2016-06-09 17:51:00 64.2200 64.2250 2016-06-09  64.22250 64339.50 64336.46
+6: 2016-06-09 18:09:00 63.9756 63.9800 2016-06-09  63.97780 64090.60 64092.18
+      si.date si.close stavkabid stavkaask i.stavka       Date daysdiff diffs
+1: 2016-06-09 64389.27   0.11346   0.10958  0.11152 2016-06-09        7     7
+2: 2016-06-09 64478.67   0.11640   0.12594  0.12117 2016-06-09        7     7
+3: 2016-06-09 64399.85   0.12368   0.16742  0.14555 2016-06-09        7     7
+4: 2016-06-09 64538.03   0.12256   0.11500  0.11878 2016-06-09        7     7
+5: 2016-06-09 64337.98   0.11950   0.11146  0.11548 2016-06-09        7     7
+6: 2016-06-09 64091.39   0.11500   0.11218  0.11359 2016-06-09        7     7
+   newdiffs  avstavka1    avstavka2 stavkaexp spreadplusunreal
+1:        6 0.01858667 0.0002891617 0.1160328        0.1397828
+2:        6 0.02019500 0.0003137940 0.1157986        0.1395486
+3:        6 0.02425833 0.0003775363 0.1157441        0.1394941
+4:        6 0.01979667 0.0003073098 0.1149823        0.1387323
+5:        6 0.01924667 0.0002996873 0.1150553        0.1388053
+6:        6 0.01893167 0.0002959099 0.1148993        0.1386493
+   spreadminusunreal   id
+1:        0.09228280 5777
+2:        0.09204858 5824
+3:        0.09199405 5859
+4:        0.09123231 5909
+5:        0.09130533 5921
+6:        0.09114934 5939
+[1] "USD000UTSTOM@CETS"
+[1] "SIM6@FORTS"
+[1] "NA"
+                  Time                    Security   Price Volume Direction
+1: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6975    123       Buy
+2: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.7000     27       Buy
+3: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.7000      5       Buy
+4: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6250    200       Buy
+5: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6000     27      Sell
+6: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6000      5      Sell
+[1] "U"
+      time                       
+ Min.   :2016-06-09 10:15:00.00  
+ 1st Qu.:2016-06-09 13:25:30.00  
+ Median :2016-06-09 16:55:00.00  
+ Mean   :2016-06-09 16:58:18.17  
+ 3rd Qu.:2016-06-09 20:29:30.00  
+ Max.   :2016-06-09 23:40:00.00  
+                  Time                  Security Price Volume Direction
+1: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63711      3      Sell
+2: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63711      5      Sell
+3: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63710      6      Sell
+4: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63710     10      Sell
+5: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63707     50      Sell
+6: 2016-06-09 10:00:00 Si-6.16 [FORTS: Фьючерсы] 63707      8      Sell
+[1] "S"
+      time                       
+ Min.   :2016-06-09 10:15:00.00  
+ 1st Qu.:2016-06-09 13:25:30.00  
+ Median :2016-06-09 16:55:00.00  
+ Mean   :2016-06-09 16:58:18.17  
+ 3rd Qu.:2016-06-09 20:29:30.00  
+ Max.   :2016-06-09 23:40:00.00  
+[1] "USD000UTSTOM@CETS!: 2016_06_04 not found"
+[1] "USD000UTSTOM@CETS!: 2016_06_05 not found"
+[1] "USD000UTSTOM@CETS!: 2016_06_09 not found"
+[1] "mask chosen"
+[1] "bid"
+[1] "ask"
+[1] "SIM6@FORTS!: 2016_06_04 not found"
+[1] "SIM6@FORTS!: 2016_06_05 not found"
+[1] "SIM6@FORTS!: 2016_06_09 not found"
+[1] "mask chosen"
+[1] "bid"
+[1] "ask"
+[1] 2
+[1] 1 2
+[1] 2 6
+Предупреждение в `[.data.table`(tab, , `:=`(stavkabid, (si.bid * num1 - dol.bid *  :
+  Invalid .internal.selfref detected and fixed by taking a (shallow) copy of the data.table so that := can add this new column by reference. At an earlier point, this data.table has been copied by R (or been created manually using structure() or similar). Avoid key<-, names<- and attr<- which in R currently (and oddly) may copy the whole data.table. Use set* syntax instead to avoid copying: ?set, ?setnames and ?setattr. Also, in R<=v3.0.2, list(DT1,DT2) copied the entire DT1 and DT2 (R's list() used to copy named objects); please upgrade to R>v3.0.2 if that is biting. If this message doesn't help, please report to datatable-help so the root cause can be fixed.
+[1] "select [Date], [Time], [SecurityCode], Price, Volume, Side from dbo.DBQuikTrades (nolock) where (Portfolio = 'MB0177810692'  or Portfolio = 'R0L0LL5') \n           and (convert(Date, [Date], 103) >= '2016-05-30') and  (convert(Date, [Date], 103) <= '2016-06-09')"
+[1] "select [Date], [Time], [SecurityCode], Price, Volume, Side from dbo.DBQuikTrades114 (nolock) where (Portfolio = 'MB0177810692'  or Portfolio = 'R0L0LL5') \n           and (convert(Date, [Date], 103) >= '2016-05-30') and  (convert(Date, [Date], 103) <= '2016-06-09')"
+              usd.Time      usd.Security usd.Volume usd.Price usd.Direction
+1: 2016-06-09 15:27:16 USD000UTSTOM@CETS         10   64.2250           Buy
+2: 2016-06-09 16:14:13 USD000UTSTOM@CETS         25   64.2775           Buy
+3: 2016-06-09 16:49:08 USD000UTSTOM@CETS         25   64.2250           Buy
+4: 2016-06-09 17:39:02 USD000UTSTOM@CETS         25   64.4100           Buy
+5: 2016-06-09 17:50:35 USD000UTSTOM@CETS         25   64.2000           Buy
+6: 2016-06-09 18:09:16 USD000UTSTOM@CETS        -25   64.0075          Sell
+     usd.Date usd.hedgeid usd.hedgeidmin             si.Time si.Security
+1: 2016-06-09         194            194 2016-06-09 15:27:16  SIM6@FORTS
+2: 2016-06-09         197            195 2016-06-09 16:14:31  SIM6@FORTS
+3: 2016-06-09         222            210 2016-06-09 16:49:08  SIM6@FORTS
+4: 2016-06-09         232            232 2016-06-09 17:39:06  SIM6@FORTS
+5: 2016-06-09         234            233 2016-06-09 17:50:56  SIM6@FORTS
+6: 2016-06-09         244            235 2016-06-09 18:09:16  SIM6@FORTS
+   si.Volume si.Price si.Direction    si.Date si.id  diff stavka deltatime
+1:       -10   64.345         Sell 2016-06-09    56 120.0 0.1200         0
+2:        -7   64.397         Sell 2016-06-09    57 119.5 0.1195        18
+3:        -1   64.345         Sell 2016-06-09    60 120.0 0.1200         0
+4:       -25   64.534         Sell 2016-06-09    62 124.0 0.1240         4
+5:       -12   64.314         Sell 2016-06-09    63 114.0 0.1140        21
+6:         9   64.110          Buy 2016-06-09    64 102.5 0.1025         0
+                  Time  dol.bid  dol.ask   dol.date dol.close   si.bid   si.ask
+1: 2016-06-09 19:16:00 64.14250 64.14000 2016-06-09  64.14125 64258.64 64258.10
+2: 2016-06-09 19:17:00 64.18000 64.17980 2016-06-09  64.17990 64290.62 64288.52
+3: 2016-06-09 19:21:00 64.17050 64.16995 2016-06-09  64.17023 64292.78 64290.80
+4: 2016-06-09 19:22:00 64.17000 64.17250 2016-06-09  64.17125 64278.56 64281.94
+5: 2016-06-09 19:23:00 64.16045 64.14705 2016-06-09  64.15375 64270.34 64270.04
+6: 2016-06-09 19:24:00 64.13710 64.14180 2016-06-09  64.13945 64245.02 64252.00
+      si.date si.close stavkabid stavkaask   stavka       Date daysdiff diffs
+1: 2016-06-09 64258.37   0.11614   0.11810 0.117120 2016-06-09        7     7
+2: 2016-06-09 64289.57   0.11062   0.10872 0.109670 2016-06-09        7     7
+3: 2016-06-09 64291.79   0.12228   0.12085 0.121565 2016-06-09        7     7
+4: 2016-06-09 64280.25   0.10856   0.10944 0.109000 2016-06-09        7     7
+5: 2016-06-09 64270.19   0.10989   0.12299 0.116440 2016-06-09        7     7
+6: 2016-06-09 64248.51   0.10792   0.11020 0.109060 2016-06-09        7     7
+   newdiffs  avstavka1    avstavka2 stavkaexp spreadplusunreal
+1:        6 0.01952000 0.0003043283 0.1138224        0.1375724
+2:        6 0.01827833 0.0002847984 0.1138009        0.1375509
+3:        6 0.02026083 0.0003157357 0.1138412        0.1375912
+4:        6 0.01816667 0.0002830967 0.1138160        0.1375660
+5:        6 0.01940667 0.0003025025 0.1138297        0.1375797
+6:        6 0.01817667 0.0002833929 0.1138049        0.1375549
+   spreadminusunreal   id
+1:        0.09007243 5981
+2:        0.09005086 5982
+3:        0.09009119 5983
+4:        0.09006604 5984
+5:        0.09007967 5985
+6:        0.09005490 5986
+              usd.Time      usd.Security usd.Volume usd.Price usd.Direction
+1: 2016-06-09 15:27:16 USD000UTSTOM@CETS         10   64.2250           Buy
+2: 2016-06-09 16:14:13 USD000UTSTOM@CETS         25   64.2775           Buy
+3: 2016-06-09 16:49:08 USD000UTSTOM@CETS         25   64.2250           Buy
+4: 2016-06-09 17:39:02 USD000UTSTOM@CETS         25   64.4100           Buy
+5: 2016-06-09 17:50:35 USD000UTSTOM@CETS         25   64.2000           Buy
+6: 2016-06-09 18:09:16 USD000UTSTOM@CETS        -25   64.0075          Sell
+     usd.Date usd.hedgeid usd.hedgeidmin             si.Time si.Security
+1: 2016-06-09         194            194 2016-06-09 15:27:16  SIM6@FORTS
+2: 2016-06-09         197            195 2016-06-09 16:14:31  SIM6@FORTS
+3: 2016-06-09         222            210 2016-06-09 16:49:08  SIM6@FORTS
+4: 2016-06-09         232            232 2016-06-09 17:39:06  SIM6@FORTS
+5: 2016-06-09         234            233 2016-06-09 17:50:56  SIM6@FORTS
+6: 2016-06-09         244            235 2016-06-09 18:09:16  SIM6@FORTS
+   si.Volume si.Price si.Direction    si.Date si.id  diff stavka deltatime
+1:       -10   64.345         Sell 2016-06-09    56 120.0 0.1200         0
+2:        -7   64.397         Sell 2016-06-09    57 119.5 0.1195        18
+3:        -1   64.345         Sell 2016-06-09    60 120.0 0.1200         0
+4:       -25   64.534         Sell 2016-06-09    62 124.0 0.1240         4
+5:       -12   64.314         Sell 2016-06-09    63 114.0 0.1140        21
+6:         9   64.110          Buy 2016-06-09    64 102.5 0.1025         0
+                  Time
+1: 2016-06-09 15:27:00
+2: 2016-06-09 16:14:00
+3: 2016-06-09 16:49:00
+4: 2016-06-09 17:39:00
+5: 2016-06-09 17:51:00
+6: 2016-06-09 18:09:00
+              usd.Time      usd.Security usd.Volume usd.Price usd.Direction
+1: 2016-06-09 15:27:16 USD000UTSTOM@CETS         10   64.2250           Buy
+2: 2016-06-09 16:14:13 USD000UTSTOM@CETS         25   64.2775           Buy
+3: 2016-06-09 16:49:08 USD000UTSTOM@CETS         25   64.2250           Buy
+4: 2016-06-09 17:39:02 USD000UTSTOM@CETS         25   64.4100           Buy
+5: 2016-06-09 17:50:35 USD000UTSTOM@CETS         25   64.2000           Buy
+6: 2016-06-09 18:09:16 USD000UTSTOM@CETS        -25   64.0075          Sell
+     usd.Date usd.hedgeid usd.hedgeidmin             si.Time si.Security
+1: 2016-06-09         194            194 2016-06-09 15:27:16  SIM6@FORTS
+2: 2016-06-09         197            195 2016-06-09 16:14:31  SIM6@FORTS
+3: 2016-06-09         222            210 2016-06-09 16:49:08  SIM6@FORTS
+4: 2016-06-09         232            232 2016-06-09 17:39:06  SIM6@FORTS
+5: 2016-06-09         234            233 2016-06-09 17:50:56  SIM6@FORTS
+6: 2016-06-09         244            235 2016-06-09 18:09:16  SIM6@FORTS
+   si.Volume si.Price si.Direction    si.Date si.id  diff stavka deltatime
+1:       -10   64.345         Sell 2016-06-09    56 120.0 0.1200         0
+2:        -7   64.397         Sell 2016-06-09    57 119.5 0.1195        18
+3:        -1   64.345         Sell 2016-06-09    60 120.0 0.1200         0
+4:       -25   64.534         Sell 2016-06-09    62 124.0 0.1240         4
+5:       -12   64.314         Sell 2016-06-09    63 114.0 0.1140        21
+6:         9   64.110          Buy 2016-06-09    64 102.5 0.1025         0
+                  Time dol.bid dol.ask   dol.date dol.close   si.bid   si.ask
+1: 2016-06-09 15:27:00 64.2750 64.2805 2016-06-09  64.27775 64388.46 64390.08
+2: 2016-06-09 16:14:00 64.3600 64.3550 2016-06-09  64.35750 64476.40 64480.94
+3: 2016-06-09 16:49:00 64.2811 64.2275 2016-06-09  64.25430 64404.78 64394.92
+4: 2016-06-09 17:39:00 64.4160 64.4225 2016-06-09  64.41925 64538.56 64537.50
+5: 2016-06-09 17:51:00 64.2200 64.2250 2016-06-09  64.22250 64339.50 64336.46
+6: 2016-06-09 18:09:00 63.9756 63.9800 2016-06-09  63.97780 64090.60 64092.18
+      si.date si.close stavkabid stavkaask i.stavka       Date daysdiff diffs
+1: 2016-06-09 64389.27   0.11346   0.10958  0.11152 2016-06-09        7     7
+2: 2016-06-09 64478.67   0.11640   0.12594  0.12117 2016-06-09        7     7
+3: 2016-06-09 64399.85   0.12368   0.16742  0.14555 2016-06-09        7     7
+4: 2016-06-09 64538.03   0.12256   0.11500  0.11878 2016-06-09        7     7
+5: 2016-06-09 64337.98   0.11950   0.11146  0.11548 2016-06-09        7     7
+6: 2016-06-09 64091.39   0.11500   0.11218  0.11359 2016-06-09        7     7
+   newdiffs  avstavka1    avstavka2 stavkaexp spreadplusunreal
+1:        6 0.01858667 0.0002891617 0.1160328        0.1397828
+2:        6 0.02019500 0.0003137940 0.1157986        0.1395486
+3:        6 0.02425833 0.0003775363 0.1157441        0.1394941
+4:        6 0.01979667 0.0003073098 0.1149823        0.1387323
+5:        6 0.01924667 0.0002996873 0.1150553        0.1388053
+6:        6 0.01893167 0.0002959099 0.1148993        0.1386493
+   spreadminusunreal   id
+1:        0.09228280 5777
+2:        0.09204858 5824
+3:        0.09199405 5859
+4:        0.09123231 5909
+5:        0.09130533 5921
+6:        0.09114934 5939
+[1] "USD000UTSTOM@CETS"
+[1] "SIM6@FORTS"
+[1] "NA"
+                  Time                    Security   Price Volume Direction
+1: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6975    123       Buy
+2: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.7000     27       Buy
+3: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.7000      5       Buy
+4: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6250    200       Buy
+5: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6000     27      Sell
+6: 2016-06-09 10:00:00 USDRUB_TOM [МБ Валюта: ЕТС] 63.6000      5      Sell
+[1] "U"
+      time                       
+ Min.   :2016-06-09 10:15:00.00  
+ 1st Qu.:2016-06-09 13:25:30.00  
+ Median :2016-06-09 16:55:00.00  
+ Mean   :2016-06-09 16:58:18.17  
+ 3rd Qu.:2016-06-09 20:29:30.00  
+ Max.   :2016-06-09 23:40:00.00  
